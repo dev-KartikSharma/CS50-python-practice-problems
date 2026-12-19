@@ -11,6 +11,6 @@ file_types = {
     "bin" : "application/octet-stream"
 }
 
-ext = name.rsplit(".", 1)[-1] if "." in name else ""
+ext = name.rsplit(".", 1)[-1] if "." in name else "" # str.split or str.rsplit(sep=None, maxsplit=-1)
 print(ext)
-print(file_types.get(ext, "application/octet-stream"))
+print(file_types.get(ext, "application/octet-stream")) # dict.get(<key to find>, <default value if not found>)
